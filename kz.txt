@@ -1,5 +1,5 @@
 #profile-title: base64:YmF6YS5uZXQgwrcg0JrQsNC30LDRhdGB0YLQsNC9
-#announce: base64:0KfQtdGC0YvRgNC1INC/0YPQsdC70LjRh9C90YvRhSDQv9GA0L7RhNC40LvRjyDQmtCw0LfQsNGF0YHRgtCw0L3QsC4g0JLRi9Cx0LXRgNC40YLQtSDRgdC10YDQstC10YAg0Lgg0L3QsNC20LzQuNGC0LUg0LrQvdC+0L/QutGDINC/0L7QtNC60LvRjtGH0LXQvdC40Y8u
+#announce: base64:0JXRgdC70Lgg0YXQvtGC0LjRgtC1INC/0L7QtNC00LXRgNC20LDRgtGMINCg0YPRgdC70LDQvdCwIOKAlCDQv9C10YDQtdCy0L7QtCDQv9C+INC90L7QvNC10YDRgyArNyA5MDYgMjk4LTU4LTMzLCDQodCx0LXRgNCx0LDQvdC6Lg==
 #profile-web-page-url: https://github.com/alexs0865/happ-configs/tree/main/baza-kz
 vless://73615ac1-d383-4a53-a362-7de354de74ec@185.91.126.17:443?flow=xtls-rprx-vision&security=reality&sni=kar.sys-api-gateway.net&fp=firefox&pbk=dBpUsT8Bl5zvMPonXgIJjSb1KGSSCu27XvIEGJX3rBg&sid=1121#%F0%9F%87%B0%F0%9F%87%BF%20baza.net%20%C2%B7%20KZ-02
 vless://427fa6a1-22ab-4428-8c1a-4441e9b4e5f5@5.180.20.89:8890?encryption=mlkem768x25519plus.native.1rtt.9LGqA2Qgkv1zpUlXJJSFE6nIQgUbGXhD5vlT8aJvezA&security=tls&sni=check-kz1.kz.rpc.instacheck.top&alpn=h2&fp=firefox&type=grpc&serviceName=media.playback.v1.SessionGateway#%F0%9F%87%B0%F0%9F%87%BF%20baza.net%20%C2%B7%20KZ-04
