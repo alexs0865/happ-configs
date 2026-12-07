@@ -9,7 +9,7 @@
 Скопируйте адрес ниже. В Happ нажмите **+** и добавьте подписку из буфера обмена.
 
 ```text
-https://raw.githubusercontent.com/alexs0865/happ-configs/main/baza-kz/kz.txt
+https://raw.githubusercontent.com/alexs0865/happ-configs/main/kz.txt
 ```
 
 Выберите сервер в группе **baza.net · Казахстан** и включите подключение. Если один профиль недоступен, выберите другой. Для получения изменений обновите подписку в Happ.
